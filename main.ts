@@ -5,9 +5,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The entry: one tight sentence, no qualifiers, no throat-clearing — a claim
-// a working engineer could argue with and still find true.
+// a working engineer could argue with and still find true. The revision
+// drops the junior-obsolete clause and lands the slower-reviewing point.
 const LINE =
-  "The best AI coding agents made junior developers obsolete and senior developers into full-time reviewers — and reviewers ship slower than writers.";
+  "AI coding agents turned senior developers into full-time reviewers, and reviewing someone else's code is slower than writing your own ever was.";
 
 // The gate: 1 to 199 characters, a single line, nothing else.
 const chars = [...LINE].length;
